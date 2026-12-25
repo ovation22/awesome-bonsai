@@ -102,6 +102,10 @@ Professionals who teach openly, through classes, intensives, or apprenticeships.
 
 - [Pacific Bonsai Expo](https://pacificbonsaiexpo.org) - Biennial exhibition of North American bonsai in the San Francisco Bay Area.
 - [US National Bonsai Exhibition](https://valavanisbonsaiblog.com/2025/09/21/2025-9th-us-national-bonsai-exhibition-a-great-success/) - Biennial exhibition in Rochester, New York, since 2008. The tenth is planned for September 2027.
+- [Gafu-ten](https://shohin-bonsai.or.jp) - Japan's largest _shohin_ exhibition, about 600 small bonsai each January at Miyako Messe, Kyoto. Run by the All Japan Shohin Bonsai Association (in Japanese).
+- [Kokufu-ten](https://bonsaitonight.com/2026/03/06/special-trees-at-the-100th-kokufu-exhibit/) - Japan's national exhibition, held each February at the Tokyo Metropolitan Art Museum since 1934. Linked here to Bonsai Tonight's report on the 100th show, in 2026.
+- [Sakufu-ten](https://bonsaikumiai.jp/exhibition/sakufuten/) - The professional growers' exhibition in Ueno, Tokyo, where the top award is the Prime Minister's Prize. Run by the Japan Bonsai Cooperative Association (in Japanese).
+- [Taikan-ten](https://bonsaikumiai.jp/exhibition/taikanten/) - Kyoto's major exhibition each November at Miyako Messe: conifers, deciduous trees, _satsuki_, _shohin_, and viewing stones. Run by the Japan Bonsai Cooperative Association (in Japanese).
 
 ## Species and Horticulture
 
