@@ -145,6 +145,10 @@ Gardens and museums that show bonsai on a regular schedule, not only during a ye
 - [Kokufu-ten](https://bonsaitonight.com/2026/03/06/special-trees-at-the-100th-kokufu-exhibit/) - Japan's national exhibition, held each February at the Tokyo Metropolitan Art Museum since 1934. Linked here to Bonsai Tonight's report on the 100th show, in 2026.
 - [Sakufu-ten](https://bonsaikumiai.jp/exhibition/sakufuten/) - The professional growers' exhibition in Ueno, Tokyo, where the top award is the Prime Minister's Prize. Run by the Japan Bonsai Cooperative Association (in Japanese).
 - [Taikan-ten](https://bonsaikumiai.jp/exhibition/taikanten/) - Kyoto's major exhibition each November at Miyako Messe: conifers, deciduous trees, _satsuki_, _shohin_, and viewing stones. Run by the Japan Bonsai Cooperative Association (in Japanese).
+- [The Trophy](https://bonsaiassociation.be/trophy/) - Europe's largest bonsai show, each February in Genk, Belgium, with demonstrations and more than 100 traders. Run by Bonsai Association Belgium.
+- [Hwa Fong Exhibition](https://www.bonsaiempire.com/blog/hwa-fong-2022) - Taiwan's national exhibition, for which each of 26 clubs nominates its ten best trees. Linked here to Bonsai Empire's report on the 2022 show.
+- [Mid-America Bonsai Exhibition](https://www.midwestbonsai.org/august-exhibition) - The Midwest Bonsai Society's judged show each August at the Chicago Botanic Garden, held for more than 45 years.
+- [Winter Silhouette Bonsai Show](https://www.winterbonsai.net) - Each December in Kannapolis, North Carolina, when deciduous trees show their bare branch structure.
 
 ## Species and Horticulture
 
