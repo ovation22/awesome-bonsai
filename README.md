@@ -73,6 +73,7 @@ Professionals who teach openly, through classes, intensives, or apprenticeships.
 - [Bonsai Boon](https://www.bonsaiboon.com) - Boon Manakitivipart's hands-on intensives, six students at a time, in Sacramento, California.
 - [David Benavente](https://davidbenavente.com) - Bonsai school at beginner and intermediate levels, plus workshops, at his studio in Galapagar, near Madrid, Spain (in Spanish).
 - [Dogwood Studios](https://www.dogwoodstudiosnc.com) - Tyler Sherrod's workshops and video courses in Hickory, North Carolina. He apprenticed with Shinji Suzuki in Japan.
+- [First Branch Bonsai](https://www.firstbranchbonsai.com) - Todd Schlafer's annual classes in styling and repotting at his garden in Denver, Colorado, with a focus on Rocky Mountain native species.
 - [Italian Bonsai Dream](https://italianbonsaidream.com) - Mauro Stemberger's intensive courses and bonsai school at his garden in Feltre, Italy.
 - [Peter Tea Bonsai](https://www.ptbonsai.com) - Peter Tea teaches across the country from Auburn, California, after an apprenticeship in Japan.
 - [RAKUYŌ](https://www.rakuyobonsai.com) - Andrew Robson's garden and school for deciduous bonsai in Portland, Oregon.
