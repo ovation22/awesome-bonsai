@@ -91,7 +91,7 @@ Professionals who teach openly, through classes, intensives, or apprenticeships.
 - [Golden State Bonsai Federation](https://www.gsbfbonsai.org) - California's federation of clubs; publishes _Golden Statements_ and maintains two public collections.
 - [National Bonsai Foundation](https://www.bonsai-nbf.org) - Supports the National Bonsai & Penjing Museum in Washington, DC.
 - [World Bonsai Friendship Federation](https://www.wbffbonsai.org) - Holds the World Bonsai Convention every four years (the next is in Maastricht, Netherlands, in 2030) and keeps a calendar of major shows worldwide.
-- [European Bonsai Association](http://www.ebabonsai.com) - Federation of 19 national associations; holds a convention each year and the New Talent Competition for young artists.
+- [European Bonsai Association](http://www.ebabonsai.com) - Federation of 19 national associations; holds a convention each year and the New Talent Competition.
 
 ## Clubs and Directories
 
