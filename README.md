@@ -109,6 +109,7 @@ Gardens and museums that show bonsai on a regular schedule, not only during a ye
 
 ### United States
 
+- [Aldridge Gardens](https://aldridgegardens.com/nature/meyer-bonsai-terrace.html) - Hoover, Alabama. The Meyer Bonsai Terrace, curated by John Walker of Walking Tree Bonsai, with trees rotated several times a year.
 - [Arnold Arboretum](https://arboretum.harvard.edu/collections/bonsai-and-penjing-collection) - Boston, Massachusetts. Harvard's Larz Anderson collection, given in 1937, on view from mid-April to mid-November.
 - [Bonsai Garden at Lake Merritt](https://gardensatlakemerritt.org/bonsai-garden/) - Oakland, California. GSBF's Northern California collection, including trees from John Naka.
 - [Brooklyn Botanic Garden](https://www.bbg.org/collections/gardens/bonsai_museum) - Brooklyn, New York. The C.V. Starr Bonsai Museum shows a collection begun in 1925, now more than 400 trees.
