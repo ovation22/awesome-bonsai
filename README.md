@@ -71,6 +71,7 @@ that are still maintained.
 Professionals who teach openly, through classes, intensives, or apprenticeships. Teachers whose main resource is listed elsewhere, such as Bonsai Tonight, Crataegus Bonsai, Bonsai Mirai, Bonsai-U, and the International Bonsai Arboretum, are not repeated here.
 
 - [Bonsai Boon](https://www.bonsaiboon.com) - Boon Manakitivipart's hands-on intensives, six students at a time, in Sacramento, California.
+- [Bonsai Learning Center](https://bonsailearningcenter.com/educational-programs/) - Bryan Mercer's beginner classes, bring-your-own-tree sessions, and one-on-one lessons in Statesville and Holly Springs, North Carolina.
 - [David Benavente](https://davidbenavente.com) - Bonsai school at beginner and intermediate levels, plus workshops, at his studio in Galapagar, near Madrid, Spain (in Spanish).
 - [Dogwood Studios](https://www.dogwoodstudiosnc.com) - Tyler Sherrod's workshops and video courses in Hickory, North Carolina. He apprenticed with Shinji Suzuki in Japan.
 - [First Branch Bonsai](https://www.firstbranchbonsai.com) - Todd Schlafer's annual classes in styling and repotting at his garden in Denver, Colorado, with a focus on Rocky Mountain native species.
