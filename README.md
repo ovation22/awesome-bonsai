@@ -82,6 +82,7 @@ Professionals who teach openly, through classes, intensives, or apprenticeships.
 - [Peter Tea Bonsai](https://www.ptbonsai.com) - Peter Tea teaches across the country from Auburn, California, after an apprenticeship in Japan.
 - [Progetto Futuro European Bonsai School](https://progettofuturobonsai.blogspot.com/p/progetto-futuro-european-bonsai-school.html) - Enrico Savini's school in Monteveglio, near Bologna, Italy, since 2002, with group and private lessons.
 - [RAKUYŌ](https://www.rakuyobonsai.com) - Andrew Robson's garden and school for deciduous bonsai in Portland, Oregon.
+- [Rosade Bonsai Studio](https://www.rosadebonsai.com) - Chase Rosade's classes and workshops in New Hope, Pennsylvania, where he has taught since returning from study in Japan in 1970.
 
 ## Forums and Communities
 
