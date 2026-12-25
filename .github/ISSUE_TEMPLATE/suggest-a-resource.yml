@@ -1,0 +1,62 @@
+name: Suggest a resource
+description: Recommend a book, blog, teacher, collection, or anything else for the list. No Git needed.
+title: "Suggest: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. The list only includes resources you'd recommend to a friend who grows trees, so tell us why this one earns its place. The [contribution guidelines](https://github.com/ovation22/awesome-bonsai/blob/main/contributing.md) explain what belongs.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The resource's name, as it should appear in the list.
+      placeholder: "e.g. The Little Book of Bonsai"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The resource's own site where it has one. Books link to the publisher or the author.
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Books
+        - Blogs and Articles
+        - Podcasts
+        - Video
+        - Teachers
+        - Forums and Communities
+        - Organizations
+        - Clubs and Directories
+        - Public Collections
+        - Exhibitions
+        - Species and Horticulture
+        - History
+        - For Developers
+        - Not sure, or a new section
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: What does a reader get from it? Is it still active? If it's a paid course or subscription, say so.
+    validations:
+      required: true
+  - type: dropdown
+    id: own-work
+    attributes:
+      label: Is this your own work, or are you connected to it?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
