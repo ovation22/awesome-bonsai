@@ -29,6 +29,10 @@ that are still maintained.
 - [Bonsai Heresy](https://www.goodreads.com/book/show/53496136) - Michael Hagedorn tests 56 common bonsai beliefs against horticultural science and tradition.
 - [Principles of Bonsai Design](https://bonsaibark.com/2015/08/08/john-naka-dave-de-groot-the-principles-of-bonsai-design/) - David De Groot, longtime curator of what is now the Pacific Bonsai Museum, on design, composition, and display.
 - [Developing Japanese Black Pine Bonsai](https://matsubonsai.com/book/) - How Japanese black pine develops from seed to exhibition, with the reasoning behind each technique.
+- [Bonsai Techniques I](https://www.goodreads.com/book/show/2900765-bonsai-techniques-i) - John Naka's 1973 manual, long the standard reference for American growers. Out of print; used copies are expensive.
+- [Bonsai Techniques II](https://www.goodreads.com/book/show/3542561-bonsai-techniques-ii) - Naka's 1982 sequel, for growers past the basics.
+- [The Japanese Art of Miniature Trees and Landscapes](https://www.goodreads.com/book/show/625057.The_Japanese_Art_of_Miniature_Trees_and_Landscapes) - Yuji Yoshimura and Giovanna M. Halford's 1957 book, one of the first serious bonsai references in English.
+- [Bonsai: Its Art, Science, History and Philosophy](https://www.goodreads.com/book/show/731356.Bonsai) - Deborah Koreshoff's 1984 survey of the history, horticulture, and design of bonsai.
 
 ## Blogs and Articles
 
@@ -39,6 +43,7 @@ that are still maintained.
 - [Evergreen Gardenworks](https://www.evergreengardenworks.com) - Brent Walston's detailed articles on propagation and species care.
 - [Bonsai Bark](https://bonsaibark.com) - Stone Lantern's blog: news, books, and photographs of notable trees.
 - [Bonsai Empire](https://www.bonsaiempire.com) - Beginner guides, species pages, and directories of clubs and nurseries.
+- [Matsu Bonsai](https://matsubonsai.com) - John Callaway's articles on developing pines and other species, artist profiles, and a blog archive back to 2008.
 
 ## Podcasts
 

@@ -33,7 +33,8 @@ these before opening a pull request.
   period, and says what the reader gets, not that it's "great" or "the best".
 - Add the entry at the end of the most fitting section. Suggest a new section only when there are at
   least three entries for it.
-- Use the resource's own site where it has one. Books link to the publisher or the author.
+- Use the resource's own site where it has one. Books link to the publisher or the author, or to
+  Goodreads when neither has a page for the book.
 - Check that the link works and has no tracking parameters.
 
 ## Removing or fixing entries
