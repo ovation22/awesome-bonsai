@@ -21,6 +21,7 @@ that are still maintained.
   - [Canada](#canada)
   - [Europe](#europe)
   - [Japan](#japan)
+  - [Australia](#australia)
 - [Exhibitions](#exhibitions)
 - [Species and Horticulture](#species-and-horticulture)
 - [History](#history)
@@ -63,12 +64,14 @@ that are still maintained.
 - [Bonsai-U](https://www.youtube.com/@BonsaiU) - Bjorn Bjorholm's free course, from basic care to advanced styling.
 - [Herons Bonsai](https://www.youtube.com/@heronsbonsaiuk) - Peter Chan's nursery in England; practical work sessions.
 - [The Bonsai Zone](https://www.youtube.com/@TheBonsaiZone) - Nigel Saunders works his own trees through the seasons, at length.
+- [Graham Potter](https://www.youtube.com/@GrahamWPotter) - The founder of the UK's Kaizen Bonsai develops and restyles his own trees, from privet to _yamadori_ juniper.
 
 ## Teachers
 
 Professionals who teach openly, through classes, intensives, or apprenticeships. Teachers whose main resource is listed elsewhere, such as Bonsai Tonight, Crataegus Bonsai, Bonsai Mirai, Bonsai-U, and the International Bonsai Arboretum, are not repeated here.
 
 - [Bonsai Boon](https://www.bonsaiboon.com) - Boon Manakitivipart's hands-on intensives, six students at a time, in Sacramento, California.
+- [David Benavente](https://davidbenavente.com) - Bonsai school at beginner and intermediate levels, plus workshops, at his studio in Galapagar, near Madrid, Spain (in Spanish).
 - [Dogwood Studios](https://www.dogwoodstudiosnc.com) - Tyler Sherrod's workshops and video courses in Hickory, North Carolina. He apprenticed with Shinji Suzuki in Japan.
 - [Italian Bonsai Dream](https://italianbonsaidream.com) - Mauro Stemberger's intensive courses and bonsai school at his garden in Feltre, Italy.
 - [Peter Tea Bonsai](https://www.ptbonsai.com) - Peter Tea teaches across the country from Auburn, California, after an apprenticeship in Japan.
@@ -79,6 +82,7 @@ Professionals who teach openly, through classes, intensives, or apprenticeships.
 - [Bonsai Nut](https://www.bonsainut.com) - The largest English-language bonsai forum, with active species and regional sections.
 - [r/Bonsai](https://www.reddit.com/r/Bonsai/) - Reddit's bonsai community; the beginner threads answer most first-year questions.
 - [Mirai Forum](https://forum.bonsaimirai.com) - Discussion board attached to Bonsai Mirai, open to read.
+- [AusBonsai](https://ausbonsai.com.au/forum/) - Australia's bonsai forum and wiki, for growing in Southern Hemisphere seasons. Free registration to see photos.
 
 ## Organizations
 
@@ -87,6 +91,7 @@ Professionals who teach openly, through classes, intensives, or apprenticeships.
 - [Golden State Bonsai Federation](https://www.gsbfbonsai.org) - California's federation of clubs; publishes _Golden Statements_ and maintains two public collections.
 - [National Bonsai Foundation](https://www.bonsai-nbf.org) - Supports the National Bonsai & Penjing Museum in Washington, DC.
 - [World Bonsai Friendship Federation](https://www.wbffbonsai.org) - Holds the World Bonsai Convention every four years (the next is in Maastricht, Netherlands, in 2030) and keeps a calendar of major shows worldwide.
+- [European Bonsai Association](http://www.ebabonsai.com) - Federation of 19 national associations; holds a convention each year and the New Talent Competition for young artists.
 
 ## Clubs and Directories
 
@@ -130,6 +135,7 @@ Gardens and museums that show bonsai on a regular schedule, not only during a ye
 ### Europe
 
 - [Crespi Bonsai Museum](https://www.crespibonsai.com/en/237-museum) - Parabiago, Italy. Opened in 1991 as the first permanent bonsai museum; about 200 trees, shown in rotation by season.
+- [Luis Vallejo Bonsai Museum](https://luisvallejoestudiobonsai.com/en/) - Alcobendas, Madrid, Spain. More than forty years of Luis Vallejo's collecting, Spanish native species alongside trees from Japan, with guided tours and courses.
 - [National Bonsai Collection](https://birminghambotanicalgardens.org.uk/the-national-bonsai-collection-open-days/) - Birmingham, England. In the Japanese Garden at Birmingham Botanical Gardens, cared for by the Friends of the National Bonsai Collection.
 
 ### Japan
@@ -137,6 +143,10 @@ Gardens and museums that show bonsai on a regular schedule, not only during a ye
 - [Omiya Bonsai Art Museum](https://www.bonsai-art-museum.jp/en/) - Saitama. Public museum in the Omiya Bonsai Village.
 - [Omiya Bonsai Village](https://omiyabonsai.jp/gardens) - Saitama. Family bonsai gardens open to visitors; Toju-en has held classes for visitors since 1966.
 - [Shunka-en](https://shunkaen-bonsai.com) - Tokyo. Kunio Kobayashi's garden and museum.
+
+### Australia
+
+- [National Bonsai and Penjing Collection of Australia](https://www.nationalarboretum.act.gov.au/living-collections/national-bonsai-and-penjing-collection-of-australia) - Canberra. About 75 trees on display at the National Arboretum, many of them Australian natives such as banksias and eucalypts. Also hosts the Bonsai Reshaped festival.
 
 ## Exhibitions
 
