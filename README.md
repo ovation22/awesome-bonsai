@@ -17,6 +17,10 @@ that are still maintained.
 - [Organizations](#organizations)
 - [Clubs and Directories](#clubs-and-directories)
 - [Public Collections](#public-collections)
+  - [United States](#united-states)
+  - [Canada](#canada)
+  - [Europe](#europe)
+  - [Japan](#japan)
 - [Exhibitions](#exhibitions)
 - [Species and Horticulture](#species-and-horticulture)
 - [History](#history)
@@ -86,17 +90,52 @@ Professionals who teach openly, through classes, intensives, or apprenticeships.
 ## Clubs and Directories
 
 - [Bonsai Empire club directory](https://www.bonsaiempire.com/locations/clubs/) - Clubs by country and state; the quickest way to find one near you.
+- [American Bonsai Society club directory](https://www.americanbonsaisociety.org/bonsai-clubs-usa/) - US clubs by state, with a form for adding or correcting a listing.
+- [BCI club directory](https://www.bonsai-bci.com/clubs) - Bonsai Clubs International's member clubs around the world.
 - [Bonsai Empire nursery directory](https://www.bonsaiempire.com/locations/bonsai-trees-for-sale/) - Nurseries and shops by country and state.
 
 ## Public Collections
 
-- [National Bonsai & Penjing Museum](https://www.usna.usda.gov/discover/gardens-collections/national-bonsai-penjing-museum) - Washington, DC. Japanese, Chinese, and North American collections at the US National Arboretum.
-- [Pacific Bonsai Museum](https://pacificbonsaimuseum.org) - Federal Way, Washington. A museum devoted to the living art of bonsai.
-- [Bonsai Garden at Lake Merritt](https://gardensatlakemerritt.org/bonsai-garden/) - Oakland, California. GSBF's collection, including trees from John Naka.
+Gardens and museums that show bonsai on a regular schedule, not only during a yearly show. Many put their hardy trees away for the winter, so check the season before you go.
+
+### United States
+
+- [Arnold Arboretum](https://arboretum.harvard.edu/collections/bonsai-and-penjing-collection) - Boston, Massachusetts. Harvard's Larz Anderson collection, given in 1937, on view from mid-April to mid-November.
+- [Bonsai Garden at Lake Merritt](https://gardensatlakemerritt.org/bonsai-garden/) - Oakland, California. GSBF's Northern California collection, including trees from John Naka.
+- [Brooklyn Botanic Garden](https://www.bbg.org/collections/gardens/bonsai_museum) - Brooklyn, New York. The C.V. Starr Bonsai Museum shows a collection begun in 1925, now more than 400 trees.
+- [Chicago Botanic Garden](https://www.chicagobotanic.org/gardens/bonsai) - Glencoe, Illinois. Close to 200 trees, many in naturalistic styles from North American species, plus 19 imported from Japan by Susumu Nakamura.
+- [Como Park Zoo & Conservatory](https://comozooconservatory.org/como/bonsai-collection/) - Saint Paul, Minnesota. Shown year-round in the Ordway Gardens wing of the Marjorie McNeely Conservatory.
+- [Denver Botanic Gardens](https://www.botanicgardens.org/york-street/internationally-inspired-gardens) - Denver, Colorado. The Bill Hosokawa Bonsai Pavilion: Rocky Mountain species outdoors in season, tropical trees in a glass house.
+- [Elandan Gardens](https://elandan.com) - Bremerton, Washington. Dan Robinson's collection, set among ponds and sculpture on the shore of Puget Sound. Admission charged.
+- [Franklin Park Conservatory](https://www.fpconservatory.org/discover/gardens-collections/bonsai/) - Columbus, Ohio. A rotating selection from more than 50 trees, late March to late October.
+- [Heathcote Botanical Gardens](https://heathcotebotanicalgardens.org/our-living-galleries/bonsai-gallery/) - Fort Pierce, Florida. Jim Smith's tropical bonsai, given in 2009 and set along a walk through the gardens.
+- [Hidden Lake Gardens](https://ipf.msu.edu/hidden-lake-gardens/bonsai) - Tipton, Michigan. Michigan State University's Bonsai Courtyard, open late April to early November.
+- [The Huntington](https://www.huntington.org/bonsai-collection) - San Marino, California. Bonsai and penjing courts in the Japanese Garden, including GSBF's Southern California collection.
 - [International Bonsai Arboretum](http://www.internationalbonsai.com) - Rochester, New York. William N. Valavanis's collection and school.
-- [Omiya Bonsai Art Museum](https://www.bonsai-art-museum.jp/en/) - Saitama, Japan. Public museum in the Omiya Bonsai Village.
-- [Shunka-en](https://shunkaen-bonsai.com) - Tokyo, Japan. Kunio Kobayashi's garden and museum.
-- [Omiya Bonsai Village](https://omiyabonsai.jp/gardens) - Saitama, Japan. Family bonsai gardens open to visitors; Toju-en has held classes for visitors since 1966.
+- [Krohn Conservatory](https://www.cincinnati-oh.gov/cincyparks/visit-a-park/find-a-parkfacility/krohn-conservatory/) - Cincinnati, Ohio. The John Carroll Bonsai Gallery, with trees from the conservatory, the Bonsai Society of Greater Cincinnati, and private collections.
+- [Longwood Gardens](https://longwoodgardens.org/gardens/our-plants/our-collections/bonsai-collection) - Kennett Square, Pennsylvania. More than 150 trees, begun in 1959 with 13 from Yuji Yoshimura and more than doubled by a gift from the Kennett Collection.
+- [Matthaei Botanical Gardens](https://mbgna.umich.edu/bonsai-garden) - Ann Arbor, Michigan. The University of Michigan's bonsai garden, May to October, with more trees in the conservatory all year.
+- [Meadowlark Botanical Gardens](https://www.novaparks.com/parks/meadowlark-botanical-gardens/things-to-do/bonsai-pavilion) - Vienna, Virginia. A bonsai pavilion run with the Northern Virginia Bonsai Society, whose members lend and care for the trees.
+- [Morikami Museum and Japanese Gardens](https://morikami.org/bonsai-collection/) - Delray Beach, Florida. The Kessler Bonsai Walk, in the Japanese gardens.
+- [National Bonsai & Penjing Museum](https://www.usna.usda.gov/discover/gardens-collections/national-bonsai-penjing-museum) - Washington, DC. Japanese, Chinese, and North American collections at the US National Arboretum.
+- [North Carolina Arboretum](https://www.ncarboretum.org/visit/gardens-trails/bonsai-exhibition-garden/) - Asheville, North Carolina. The Bonsai Exhibition Garden, known for American bonsai from native species, with a tropical display in winter.
+- [Pacific Bonsai Museum](https://pacificbonsaimuseum.org) - Federal Way, Washington. A museum devoted to the living art of bonsai.
+- [Phipps Conservatory](https://www.phipps.conservatory.org/visit-and-explore/explore/plant-collections) - Pittsburgh, Pennsylvania. Temperate and tropical bonsai, including a John Naka ficus forest, and an orchid and tropical bonsai show each winter.
+
+### Canada
+
+- [Montréal Botanical Garden](https://espacepourlavie.ca/en/bonsai-and-penjings) - Montréal, Quebec. Bonsai and penjing from Japan, China, Vietnam, and North America, including trees from Wu Yee-sun's Man Lung collection.
+
+### Europe
+
+- [Crespi Bonsai Museum](https://www.crespibonsai.com/en/237-museum) - Parabiago, Italy. Opened in 1991 as the first permanent bonsai museum; about 200 trees, shown in rotation by season.
+- [National Bonsai Collection](https://birminghambotanicalgardens.org.uk/the-national-bonsai-collection-open-days/) - Birmingham, England. In the Japanese Garden at Birmingham Botanical Gardens, cared for by the Friends of the National Bonsai Collection.
+
+### Japan
+
+- [Omiya Bonsai Art Museum](https://www.bonsai-art-museum.jp/en/) - Saitama. Public museum in the Omiya Bonsai Village.
+- [Omiya Bonsai Village](https://omiyabonsai.jp/gardens) - Saitama. Family bonsai gardens open to visitors; Toju-en has held classes for visitors since 1966.
+- [Shunka-en](https://shunkaen-bonsai.com) - Tokyo. Kunio Kobayashi's garden and museum.
 
 ## Exhibitions
 
