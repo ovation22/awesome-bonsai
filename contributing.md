@@ -1,7 +1,16 @@
 # Contribution Guidelines
 
 Thanks for helping. This list stays useful only if every entry earns its place, so please check
-these before opening a pull request.
+these before suggesting something.
+
+## How to suggest something
+
+- **Not comfortable with Git?** Open an issue with the
+  [Suggest a resource](https://github.com/ovation22/awesome-bonsai/issues/new?template=suggest-a-resource.yml)
+  form. It asks for the link, the section, and why it belongs, and a maintainer adds the entry.
+- **Adding it yourself?** Open a pull request. Its checklist repeats the rules below.
+- **Found a dead link, a site that changed hands, or a resource that's no longer maintained?** Open
+  an issue or a pull request and say what you found.
 
 ## What belongs here
 
@@ -34,13 +43,8 @@ these before opening a pull request.
 - `- [Name](https://link) - Description.` The description starts with a capital letter, ends with a
   period, and says what the reader gets, not that it's "great" or "the best".
 - Put the entry in alphabetical order in the most fitting section (in Public Collections, within its
-  region), ignoring a leading "The" and punctuation. The order doesn't rank anything. Suggest a new section only when there are at
-  least three entries for it.
+  region), ignoring a leading "The" and punctuation. The order doesn't rank anything. Suggest a new
+  section only when there are at least three entries for it.
 - Use the resource's own site where it has one. Books link to the publisher or the author, or to
   Goodreads when neither has a page for the book.
 - Check that the link works and has no tracking parameters.
-
-## Removing or fixing entries
-
-Dead links, sites that have changed hands, and resources that have stopped being maintained are
-all good reasons for a pull request. Say what you found.
