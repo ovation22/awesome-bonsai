@@ -60,7 +60,7 @@ that are still maintained.
 
 ## Video
 
-- [Bonsai Mirai](https://bonsaimirai.com) - Ryan Neil's streaming library of full-length technique sessions (subscription).
+- [Bonsai Mirai](https://live.bonsaimirai.com) - Ryan Neil's streaming library of full-length technique sessions (subscription).
 - [The Bonsai Zone](https://www.youtube.com/@TheBonsaiZone) - Nigel Saunders works his own trees through the seasons, at length.
 - [Bonsaify](https://www.youtube.com/@Bonsaify) - Eric Schrader's seasonal work on pines, junipers, and elms, with the reasons behind each cut and side-by-side tests of common practices.
 - [Eisei-en Bonsai](https://www.youtube.com/@EiseienBonsai) - Bjorn Bjorholm's channel from his garden in Kyoto, Japan, including the free Bonsai-U course, from basic care to advanced styling.
