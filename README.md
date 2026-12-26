@@ -61,15 +61,15 @@ that are still maintained.
 ## Video
 
 - [Bonsai Mirai](https://bonsaimirai.com) - Ryan Neil's streaming library of full-length technique sessions (subscription).
-- [Bonsai-U](https://www.youtube.com/@BonsaiU) - Bjorn Bjorholm's free course, from basic care to advanced styling.
 - [The Bonsai Zone](https://www.youtube.com/@TheBonsaiZone) - Nigel Saunders works his own trees through the seasons, at length.
 - [Bonsaify](https://www.youtube.com/@Bonsaify) - Eric Schrader's seasonal work on pines, junipers, and elms, with the reasons behind each cut and side-by-side tests of common practices.
+- [Eisei-en Bonsai](https://www.youtube.com/@EiseienBonsai) - Bjorn Bjorholm's channel from his garden in Kyoto, Japan, including the free Bonsai-U course, from basic care to advanced styling.
 - [Graham Potter](https://www.youtube.com/@GrahamWPotter) - The founder of the UK's Kaizen Bonsai develops and restyles his own trees, from privet to _yamadori_ juniper.
 - [Herons Bonsai](https://www.youtube.com/@heronsbonsaiuk) - Peter Chan's nursery in England; practical work sessions.
 
 ## Teachers
 
-Professionals who teach openly, through classes, intensives, or apprenticeships. Teachers whose main resource is listed elsewhere, such as Bonsai Tonight, Crataegus Bonsai, Bonsai Mirai, Bonsai-U, and the International Bonsai Arboretum, are not repeated here.
+Professionals who teach openly, through classes, intensives, or apprenticeships. Teachers whose main resource is listed elsewhere, such as Bonsai Tonight, Crataegus Bonsai, Bonsai Mirai, Eisei-en Bonsai, and the International Bonsai Arboretum, are not repeated here.
 
 - [Bonsai Boon](https://www.bonsaiboon.com) - Boon Manakitivipart's hands-on intensives, six students at a time, in Sacramento, California.
 - [Bonsai Learning Center](https://bonsailearningcenter.com/educational-programs/) - Bryan Mercer's beginner classes, bring-your-own-tree sessions, and one-on-one lessons in Statesville and Holly Springs, North Carolina.
