@@ -63,6 +63,7 @@ that are still maintained.
 - [Bonsai Mirai](https://bonsaimirai.com) - Ryan Neil's streaming library of full-length technique sessions (subscription).
 - [Bonsai-U](https://www.youtube.com/@BonsaiU) - Bjorn Bjorholm's free course, from basic care to advanced styling.
 - [The Bonsai Zone](https://www.youtube.com/@TheBonsaiZone) - Nigel Saunders works his own trees through the seasons, at length.
+- [Bonsaify](https://www.youtube.com/@Bonsaify) - Eric Schrader's seasonal work on pines, junipers, and elms, with the reasons behind each cut and side-by-side tests of common practices.
 - [Graham Potter](https://www.youtube.com/@GrahamWPotter) - The founder of the UK's Kaizen Bonsai develops and restyles his own trees, from privet to _yamadori_ juniper.
 - [Herons Bonsai](https://www.youtube.com/@heronsbonsaiuk) - Peter Chan's nursery in England; practical work sessions.
 
