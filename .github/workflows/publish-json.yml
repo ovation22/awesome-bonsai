@@ -1,0 +1,58 @@
+name: Publish JSON
+
+# Builds awesome-bonsai.json from README.md and publishes it on GitHub Pages,
+# for websites that show the list. Pull requests only build it, so a README
+# change the converter can't read fails the check before it merges.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/scripts/build-json.mjs _site
+      - name: Front page points to the repository
+        run: |
+          cat > _site/index.html <<'EOF'
+          <!DOCTYPE html>
+          <meta charset="utf-8">
+          <title>Awesome Bonsai</title>
+          <meta http-equiv="refresh" content="0; url=https://github.com/ovation22/awesome-bonsai">
+          <link rel="canonical" href="https://github.com/ovation22/awesome-bonsai">
+          <p><a href="https://github.com/ovation22/awesome-bonsai">Awesome Bonsai on GitHub</a></p>
+          EOF
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
