@@ -57,6 +57,7 @@ that are still maintained.
 - [Bonsai Builders Podcast](https://podcasts.apple.com/podcast/id1833396540) - Addison Galambos on learning bonsai, from hobby to obsession.
 - [Bonsai Time Podcast](https://www.bonsaitimepodcast.com) - Monthly interviews on history and horticulture.
 - [Bonsai Wire](https://www.bonsaiwirepodcast.com) - A panel of American professionals answers listener questions and interviews artists.
+- [Deciduous Bonsai Podcast](https://www.youtube.com/playlist?list=PLmXiKQiH1tyn7y72SwxCazmXRlGgKehbX) - Andrew Robson of RAKUYŌ and Maciek, a moderator of the bonsai subreddit, on broadleaf trees: watering, wound healing, species to grow, and _yamadori_ (video, on YouTube).
 
 ## Video
 
