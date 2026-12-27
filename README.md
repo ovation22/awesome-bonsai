@@ -34,6 +34,8 @@ that are still maintained.
 - [Bonsai: Its Art, Science, History and Philosophy](https://www.goodreads.com/book/show/731356.Bonsai) - Deborah Koreshoff's 1984 survey of the history, horticulture, and design of bonsai.
 - [Bonsai Techniques I](https://www.goodreads.com/book/show/2900765-bonsai-techniques-i) - John Naka's 1973 manual, long the standard reference for American growers. Out of print; used copies are expensive.
 - [Bonsai Techniques II](https://www.goodreads.com/book/show/3542561-bonsai-techniques-ii) - Naka's 1982 sequel, for growers past the basics.
+- [Bonsai Today Masters' Series: Junipers](https://www.goodreads.com/book/isbn/9780976755036) - Stone Lantern's collection of _Bonsai Today_ articles on growing and styling junipers, from step-by-step layering to Masahiko Kimura's rock plantings.
+- [Bonsai Today Masters' Series: Pines](https://www.goodreads.com/book/isbn/9780976755005) - Stone Lantern's collection of _Bonsai Today_ articles on Japanese black and white pines: needle reduction, styling, and choosing a pot.
 - [Developing Japanese Black Pine Bonsai](https://matsubonsai.com/book/) - How Japanese black pine develops from seed to exhibition, with the reasoning behind each technique.
 - [The Essential Bonsai Book](https://www.goodreads.com/book/show/216522667) - Dupuich's follow-up on core techniques, for growers past the first few years.
 - [The Japanese Art of Miniature Trees and Landscapes](https://www.goodreads.com/book/show/625057.The_Japanese_Art_of_Miniature_Trees_and_Landscapes) - Yuji Yoshimura and Giovanna M. Halford's 1957 book, one of the first serious bonsai references in English.
