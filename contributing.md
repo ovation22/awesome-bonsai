@@ -45,6 +45,7 @@ these before suggesting something.
 - Put the entry in alphabetical order in the most fitting section (in Public Collections, within its
   region), ignoring a leading "The" and punctuation. The order doesn't rank anything. Suggest a new
   section only when there are at least three entries for it.
-- Use the resource's own site where it has one. Books link to the publisher or the author, or to
-  Goodreads when neither has a page for the book.
+- Use the resource's own site where it has one. Books link to Goodreads, so every book is linked
+  the same way; if Goodreads doesn't list it, use Open Library. A book that is free to read online
+  links to the text.
 - Check that the link works and has no tracking parameters.
