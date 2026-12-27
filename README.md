@@ -35,10 +35,10 @@ that are still maintained.
 - [Bonsai Techniques I](https://www.goodreads.com/book/show/2900765-bonsai-techniques-i) - John Naka's 1973 manual, long the standard reference for American growers. Out of print; used copies are expensive.
 - [Bonsai Techniques II](https://www.goodreads.com/book/show/3542561-bonsai-techniques-ii) - Naka's 1982 sequel, for growers past the basics.
 - [Developing Japanese Black Pine Bonsai](https://matsubonsai.com/book/) - How Japanese black pine develops from seed to exhibition, with the reasoning behind each technique.
-- [The Essential Bonsai Book](https://www.penguinrandomhouse.com/books/735826/the-essential-bonsai-book-by-jonas-dupuich/9781984862778/) - Dupuich's follow-up on core techniques, for growers past the first few years.
+- [The Essential Bonsai Book](https://www.goodreads.com/book/show/216522667) - Dupuich's follow-up on core techniques, for growers past the first few years.
 - [The Japanese Art of Miniature Trees and Landscapes](https://www.goodreads.com/book/show/625057.The_Japanese_Art_of_Miniature_Trees_and_Landscapes) - Yuji Yoshimura and Giovanna M. Halford's 1957 book, one of the first serious bonsai references in English.
-- [The Little Book of Bonsai](https://www.penguinrandomhouse.com/books/594557/the-little-book-of-bonsai-by-jonas-dupuich/9780399582592/) - Jonas Dupuich's short, photo-led introduction to keeping a tree alive and improving it.
-- [Principles of Bonsai Design](https://bonsaibark.com/2015/08/08/john-naka-dave-de-groot-the-principles-of-bonsai-design/) - David De Groot, longtime curator of what is now the Pacific Bonsai Museum, on design, composition, and display.
+- [The Little Book of Bonsai](https://www.goodreads.com/book/isbn/9780399582592) - Jonas Dupuich's short, photo-led introduction to keeping a tree alive and improving it.
+- [Principles of Bonsai Design](https://www.goodreads.com/book/isbn/9780985299811) - David De Groot, longtime curator of what is now the Pacific Bonsai Museum, on design, composition, and display.
 
 ## Blogs and Articles
 

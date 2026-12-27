@@ -19,7 +19,7 @@ body:
     id: link
     attributes:
       label: Link
-      description: The resource's own site where it has one. Books link to the publisher or the author.
+      description: The resource's own site where it has one. For a book, its Goodreads page.
       placeholder: "https://"
     validations:
       required: true
