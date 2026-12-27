@@ -153,6 +153,7 @@ Gardens and museums that show bonsai on a regular schedule, not only during a ye
 - [Crespi Bonsai Museum](https://www.crespibonsai.com/en/237-museum) - Parabiago, Italy. Opened in 1991 as the first permanent bonsai museum; about 200 trees, shown in rotation by season.
 - [Luis Vallejo Bonsai Museum](https://luisvallejoestudiobonsai.com/en/) - Alcobendas, Madrid, Spain. More than forty years of Luis Vallejo's collecting, Spanish native species alongside trees from Japan, with guided tours and courses.
 - [National Bonsai Collection](https://birminghambotanicalgardens.org.uk/the-national-bonsai-collection-open-days/) - Birmingham, England. In the Japanese Garden at Birmingham Botanical Gardens, cared for by the Friends of the National Bonsai Collection.
+- [RHS Garden Wisley](https://www.rhs.org.uk/gardens/wisley/garden-highlights/herons-bonsai-walk) - Woking, Surrey, England. The Herons Bonsai Walk, a permanent display of hardy evergreen, deciduous, and flowering bonsai from Peter Chan's nursery. Best in spring blossom and autumn color. Admission charged.
 
 ### Japan
 
