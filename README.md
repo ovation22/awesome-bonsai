@@ -185,6 +185,7 @@ Gardens and museums that show bonsai on a regular schedule, not only during a ye
 - [Bonsai on Wikipedia](https://en.wikipedia.org/wiki/Bonsai) - History from Chinese _penjing_ to the present, with terminology and styles.
 - [John Y. Naka](https://en.wikipedia.org/wiki/John_Y._Naka) - The teacher and author who did more than anyone to bring bonsai to American growers.
 - [Yamaki Pine](https://en.wikipedia.org/wiki/Yamaki_Pine) - The Japanese white pine that survived Hiroshima and came to Washington in 1976.
+- [Yuji Yoshimura](https://en.wikipedia.org/wiki/Yuji_Yoshimura) - The master who taught the first bonsai course for foreigners, in Tokyo in 1952, then taught in the US from 1958, starting at Brooklyn Botanic Garden.
 
 ## For Developers
 
