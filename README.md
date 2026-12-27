@@ -49,6 +49,7 @@ that are still maintained.
 - [Crataegus Bonsai](https://crataegus.com) - Michael Hagedorn's essays on technique, learning, and the culture of bonsai.
 - [Evergreen Gardenworks](https://www.evergreengardenworks.com) - Brent Walston's detailed articles on propagation and species care.
 - [Matsu Bonsai](https://matsubonsai.com) - John Callaway's articles on developing pines and other species, artist profiles, and a blog archive back to 2008.
+- [Shohin Bonsai Europe](https://shohin-europe.com/blog/) - Morten Albek's blog on _shohin_ (small bonsai): seasonal work, pots, and display, from his nursery in Denmark.
 - [Valavanis Bonsai Blog](https://valavanisbonsaiblog.com) - William N. Valavanis on exhibitions, Japanese bonsai, and the US National Bonsai Exhibition.
 
 ## Podcasts
