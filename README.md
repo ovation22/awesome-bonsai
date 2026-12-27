@@ -39,6 +39,7 @@ that are still maintained.
 - [The Japanese Art of Miniature Trees and Landscapes](https://www.goodreads.com/book/show/625057.The_Japanese_Art_of_Miniature_Trees_and_Landscapes) - Yuji Yoshimura and Giovanna M. Halford's 1957 book, one of the first serious bonsai references in English.
 - [The Little Book of Bonsai](https://www.goodreads.com/book/isbn/9780399582592) - Jonas Dupuich's short, photo-led introduction to keeping a tree alive and improving it.
 - [Principles of Bonsai Design](https://www.goodreads.com/book/isbn/9780985299811) - David De Groot, longtime curator of what is now the Pacific Bonsai Museum, on design, composition, and display.
+- [Satsuki Azaleas for Bonsai & Azalea Enthusiasts](https://www.goodreads.com/book/isbn/9780976755012) - Robert Z. Callaham's reference on growing and training _satsuki_, drawn from Japanese sources, with an encyclopedia of more than 1,600 cultivars.
 
 ## Blogs and Articles
 
