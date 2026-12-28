@@ -32,6 +32,7 @@ that are still maintained.
 - [Artistic Foundations of Bonsai Design](https://andyrutledge.com/book/) - Andy Rutledge's free web book on applying the principles of art, such as line, form, balance, and space, to bonsai design. Design only; no care or technique.
 - [Bonsai Heresy](https://www.goodreads.com/book/show/53496136) - Michael Hagedorn tests 56 common bonsai beliefs against horticultural science and tradition.
 - [Bonsai: Its Art, Science, History and Philosophy](https://www.goodreads.com/book/show/731356.Bonsai) - Deborah Koreshoff's 1984 survey of the history, horticulture, and design of bonsai.
+- [Bonsai Master Class](https://www.goodreads.com/book/isbn/9784805317433) - Kunio Kobayashi of Shunka-en, four-time winner of the Prime Minister's Award, on styling, repotting, pruning, and wiring, with seasonal schedules and lessons by species. Translated from the Japanese.
 - [Bonsai Techniques I](https://www.goodreads.com/book/show/2900765-bonsai-techniques-i) - John Naka's 1973 manual, long the standard reference for American growers. Out of print; used copies are expensive.
 - [Bonsai Techniques II](https://www.goodreads.com/book/show/3542561-bonsai-techniques-ii) - Naka's 1982 sequel, for growers past the basics.
 - [Developing Japanese Black Pine Bonsai](https://matsubonsai.com/book/) - How Japanese black pine develops from seed to exhibition, with the reasoning behind each technique.
