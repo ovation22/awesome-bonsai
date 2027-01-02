@@ -33,6 +33,7 @@ that are still maintained.
 - [Bonsai Heresy](https://www.goodreads.com/book/show/53496136) - Michael Hagedorn tests 56 common bonsai beliefs against horticultural science and tradition.
 - [Bonsai: Its Art, Science, History and Philosophy](https://www.goodreads.com/book/show/731356.Bonsai) - Deborah Koreshoff's 1984 survey of the history, horticulture, and design of bonsai.
 - [Bonsai Master Class](https://www.goodreads.com/book/isbn/9784805317433) - Kunio Kobayashi of Shunka-en, four-time winner of the Prime Minister's Award, on styling, repotting, pruning, and wiring, with seasonal schedules and lessons by species. Translated from the Japanese.
+- [Bonsai Techniques for Satsuki](https://openlibrary.org/works/OL6096564W) - John Naka, Richard K. Ota, and Kenko Rokkaku's 1979 guide to _satsuki_: propagation, pruning, wiring, and styling, with step-by-step examples. Out of print.
 - [Bonsai Techniques I](https://www.goodreads.com/book/show/2900765-bonsai-techniques-i) - John Naka's 1973 manual, long the standard reference for American growers. Out of print; used copies are expensive.
 - [Bonsai Techniques II](https://www.goodreads.com/book/show/3542561-bonsai-techniques-ii) - Naka's 1982 sequel, for growers past the basics.
 - [Bonsai Today Masters' Series: Junipers](https://www.goodreads.com/book/isbn/9780976755036) - Stone Lantern's collection of _Bonsai Today_ articles on growing and styling junipers, from step-by-step layering to Masahiko Kimura's rock plantings.
